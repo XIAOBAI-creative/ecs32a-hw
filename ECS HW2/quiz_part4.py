@@ -1,0 +1,69 @@
+g = 0
+print("ART: Who painted 'The Persistance of Memory'?")
+print("a. Dali\nb. Munch\nc. Picasso")
+x = (input("Enter your choice:"))
+if x =='a':
+    print("Correct!")
+    g = g+1
+else:
+    print("The correct answer was a")#No. 1
+    
+print("ENTERTAINMENT: How many oscars did Hitchcock win?")
+print("a. None\nb. One\nc. Two")
+y = (input("Enter your choice:"))
+if y =='a':
+    print("Correct!")
+    g = g+1
+else:
+    print("The correct answer was a")#No. 2
+
+print("SCIENCE: Which dinosaur is most closely related to the pelican?")
+print("a. Velociraptor\nb. Stegosaurus\nc. Pterodactyl")
+z = (input("Enter your choice:"))
+if z =='a':
+    print("Correct!")
+    g = g+1
+else:
+    print("The correct answer was a")#No. 3
+
+
+print("HISTORY: Which of the following was not invented in Baja California?")
+print("a. Margaritas\nb. Chocolate\nc. Caesar Salad")
+p = (input("Enter your choice:"))
+if p =='b':
+    print("Correct!")
+    g = g+1
+else:
+    print("The correct answer was b")#No. 4
+
+print("SCIENCE AND NATURE: Can pigs swim?")
+print("a. Yes\nb.No\nc. Only in salt water")
+l = (input("Enter your choice:"))
+if l =='a':
+    print("Correct!")
+    g = g+1
+else:
+    print("The correct answer was a")#No. 5
+
+print("SPORT AND LEISURE: What color is the middle olympic ring:")
+print("a. Red\nb. Blue\nc. Black")
+m = (input("Enter your choice:"))
+if m =='c':
+    print("Correct!")
+    g = g+1
+else:
+    print("The correct answer was c")#No. 6
+
+print("Your total score is",g)
+
+print("GENIUS: In ancient Rome, what is L divided by X?")
+w = (input("Enter your choice:"))
+if w == '5'or w == 'V':
+    print("Correct!")
+    g = g+1
+else:
+    print("The correct answer were 5 or V")
+
+
+
+
